@@ -1,0 +1,39 @@
+{
+  "name": "@world-exams/exam-engine",
+  "version": "1.0.0",
+  "description": "Universal open-core exam simulation state machine, timer, question parser, and local offline grading engine",
+  "type": "module",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "pretest": "tsc",
+    "test": "node --import tsx --test tests/engine.test.ts"
+  },
+  "keywords": [
+    "worldexams",
+    "icfes",
+    "paes",
+    "exam-engine",
+    "state-machine",
+    "scorer",
+    "oer"
+  ],
+  "license": "AGPL-3.0-only",
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "tsx": "4.23.15",
+    "typescript": "^5.9.3"
+  }
+}
