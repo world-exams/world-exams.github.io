@@ -6,12 +6,12 @@ En este repositorio se publican **solo binarios** de Campus Hub (junto con los i
 
 ## Última release verificada
 
-**v0.4.4** — <https://github.com/world-exams/world-exams.github.io/releases/tag/v0.4.4>
+**v0.4.6** — <https://github.com/world-exams/world-exams.github.io/releases/tag/v0.4.6>
 
 Archivos publicados:
 
-- `campus-hub-0.4.4-x86_64-pc-windows-gnu.zip` — Windows x64.
-- `campus-hub-0.4.4-x86_64-unknown-linux-gnu.tar.gz` — Linux x64.
+- `campus-hub-0.4.6-x86_64-pc-windows-gnu.zip` — Windows x64.
+- `campus-hub-0.4.6-x86_64-unknown-linux-gnu.tar.gz` — Linux x64.
 - `install-hub.ps1` e `install-hub-linux.sh` — instaladores.
 - `SHA256SUMS` — huellas SHA-256 para verificar las descargas.
 
