@@ -2,6 +2,10 @@
 
 Cambios públicos relevantes de World Exams · SaberParaTodos.
 
+## 2026-12-22
+
+- Campus Hub v0.4.7: la consola empieza sin institución; escribe el identificador de tu colegio y el navegador lo recuerda. Las versiones anteriores ya no se pueden descargar.
+
 ## 2026-12-19
 
 - Nueva landing pública en español (`index.html`): estática, adaptable, accesible, con temas claro y oscuro y sin dependencias externas.
